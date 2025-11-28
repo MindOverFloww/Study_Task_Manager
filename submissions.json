@@ -1,0 +1,15 @@
+[
+  {
+    "id": 1,
+    "studentUsername": "Gunu",
+    "studentRollNo": "193",
+    "subjectId": null,
+    "assignmentId": null,
+    "type": "assignment",
+    "fileName": "1764239851985-659523131-datastructures-and-algorithms (2).pdf",
+    "filePath": "/home/hack/Documents/project/uploads/submissions/1764259760849-57521262-1764239851985-659523131-datastructures-and-algorithms (2).pdf",
+    "fileSize": 352241,
+    "submittedAt": "2025-11-27T16:09:20.863Z",
+    "status": "submitted"
+  }
+]

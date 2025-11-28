@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "name": "Object Oriented Programming",
+        "code": "OOPS",
+        "description": "Object Oriented Programming Systems",
+        "icon": "code"
+    },
+    {
+        "id": 2,
+        "name": "Data Structures & Algorithms",
+        "code": "DSA",
+        "description": "Data Structures and Algorithms",
+        "icon": "code"
+    },
+    {
+        "id": 3,
+        "name": "Software Engineering",
+        "code": "SE",
+        "description": "Software Engineering Principles",
+        "icon": "book"
+    },
+    {
+        "id": 4,
+        "name": "Advanced Eng. Mathematics",
+        "code": "AEM",
+        "description": "Advanced Engineering Mathematics",
+        "icon": "calculator"
+    },
+    {
+        "id": 5,
+        "name": "TECHNICAL COMMUNICATION",
+        "code": "TC",
+        "description": "Technical Communication",
+        "icon": "book"
+    },
+    {
+        "id": 6,
+        "name": "Digital Electronics",
+        "code": "DE",
+        "description": "Digital Electronics and Logic Design",
+        "icon": "atom"
+    }
+]

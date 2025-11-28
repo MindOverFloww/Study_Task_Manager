@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyTask - Educational Platform</title>
+    <meta name="description"
+        content="StudyTask - A modern educational platform connecting students and teachers for enhanced learning experiences.">
+    <link rel="stylesheet" href="Home.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <style>
+        html {
+            background-color: #050816;
+        }
+
+        body {
+            background-color: transparent;
+        }
+    </style>
+</head>
+
+<body style="background-color: transparent; margin: 0; padding: 0;">
+    <!-- Background Elements -->
+    <div class="background-gradient"></div>
+    <div class="grid-overlay"></div>
+    <div class="floating-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+    </div>
+    <div class="particles" id="particles"></div>
+
+    <!-- Theme Toggle Button -->
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+        <span class="theme-icon sun">☀️</span>
+        <span class="theme-icon moon">🌙</span>
+    </button>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo-container">
+                <img src="logo1.png" alt="StudyTask Logo" class="logo" id="logo">
+                <h1 class="brand-name"></h1>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <main class="hero-section">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-icon">✨</span>
+                    <span class="badge-text">Welcome to the Future of Learning</span>
+                </div>
+
+                <h2 class="hero-title">
+                    Empowering Education
+                    <span class="gradient-text">Together</span>
+                </h2>
+
+                <p class="hero-description">
+                    Join our innovative platform designed to connect students and teachers
+                    in a seamless, engaging learning environment.
+                </p>
+
+                <!-- Login Buttons -->
+                <div class="login-buttons">
+                    <a href="StudentLogin.html" class="btn btn-student" id="studentLoginBtn">
+                        <span class="btn-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2L3 7V11C3 16.55 6.84 21.74 12 23C17.16 21.74 21 16.55 21 11V7L12 2Z"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path
+                                    d="M12 11C13.1046 11 14 10.1046 14 9C14 7.89543 13.1046 7 12 7C10.8954 7 10 7.89543 10 9C10 10.1046 10.8954 11 12 11Z"
+                                    stroke="currentColor" stroke-width="2" />
+                                <path d="M8 15C8 13.3431 9.79086 12 12 12C14.2091 12 16 13.3431 16 15"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                            </svg>
+                        </span>
+                        <span class="btn-content">
+                            <span class="btn-label">Student Login</span>
+                            <span class="btn-sublabel">Access your courses</span>
+                        </span>
+                        <span class="btn-arrow">→</span>
+                    </a>
+
+                    <a href="TeacherLogin.html" class="btn btn-teacher" id="teacherLoginBtn">
+                        <span class="btn-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M22 10V16C22 20 20 22 16 22H8C4 22 2 20 2 16V8C2 4 4 2 8 2H14"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path d="M22 10H18C15 10 14 9 14 6V2L22 10Z" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M7 13H13" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path d="M7 17H11" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </span>
+                        <span class="btn-content">
+                            <span class="btn-label">Teacher Login</span>
+                            <span class="btn-sublabel">Manage your classes</span>
+                        </span>
+                        <span class="btn-arrow">→</span>
+                    </a>
+                </div>
+
+                <!-- Features -->
+                <div class="features">
+                    <div class="feature-item">
+                        <div class="feature-icon">📚</div>
+                        <span class="feature-text">Interactive Learning</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">🎯</div>
+                        <span class="feature-text">Task Management</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">📊</div>
+                        <span class="feature-text">Progress Tracking</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Illustration -->
+            <div class="hero-illustration">
+                <img src="2102662-removebg-preview.png" alt="Student with checklist" class="illustration-img"
+                    id="illustration">
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <p class="footer-text">© 2025 StudyTask. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#" class="footer-link">Privacy Policy</a>
+                    <span class="footer-separator">•</span>
+                    <a href="#" class="footer-link">Terms of Service</a>
+                    <span class="footer-separator">•</span>
+                    <a href="#" class="footer-link">Contact Us</a>
+                </div>
+            </div>
+
+        </footer>
+    </div>
+
+    <script src="Home.js"></script>
+</body>
+
+</html>
