@@ -1,4 +1,4 @@
-admin 101 rinku@123
+admin 101 rinku@1234
 John Doe 123456 password123
 Dashboard Student 999 password123
 Gunu 193 Gunu@123
